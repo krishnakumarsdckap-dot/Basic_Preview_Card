@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog preview card </title>
+    <style>
+        body {
+            background-color: rgb(245, 209, 78);
+        }
+
+        .fullpage {
+            background-color: rgb(245, 209, 78);
+            max-width: 100%;
+            
+        }
+
+        .img1 img {
+            border-radius: 10px;
+            /* float: left; */
+            display: block;
+
+        }
+        .img1 img:hover{
+            transform: scale(1.01);
+        }
+        .content h3{
+            display: inline;
+        }
+        .content h3:hover{
+            color: white;
+            background-color: black;
+            
+            border-radius: 5px;
+        }
+        
+        .all{
+            padding: 0px;
+            margin: 10px;
+        }
+        .card {
+            background-color: white;
+            margin: auto;
+            /* height: 73%; */
+            max-width: 22%;
+            border-radius: 10px;
+            padding-top: 10px;
+            padding-left: 10px;
+            margin-top: 80px;
+            box-shadow: 10px 10px 5px;
+            
+        }
+
+        .btn {
+            
+            border: none;
+            /* height: 30px; */
+            color: black;
+            border-radius: 5px;
+            margin-top: 10px;
+            animation: col 5s infinite;
+        }
+        .btn:hover{
+            transform: scale(1.02);
+            cursor: pointer;
+        }
+        @keyframes col{
+           50%{
+                background-color: rgb(245, 209, 78);
+                color: black;
+           } 
+           100%{
+            background-color: black;
+            color: white;
+            box-shadow: 2px 2px 2px gray;
+           }
+           
+        }
+        
+
+        .img2 {
+            display: flex;
+        }
+
+        .img2 img {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .img2:hover{
+            transform: scale(1.01);
+        }
+
+
+        @media (max-width:320px) {
+            .card {
+                max-width: 222px;
+            }
+            .img1 img{
+                width: 97%;
+                
+            }
+        }
+
+        @media screen and (max-width: 375px) {
+            .card {
+                max-width: 250px;
+            }
+        }
+
+        @media screen and (max-width:425px) {
+            .card {
+                max-width: 350px;
+            }
+        }
+
+        @media screen and (max-width:768px) {
+            .card {
+                max-width: 350px;
+            }
+
+        }
+
+        @media screen and (max-width: 1677px) {
+            .card {
+                max-width: 350px;
+
+            }
+        @media screen and (min-width:2560px) {
+            .card{
+                min-width: 350px;
+            }
+        }
+
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- Full Page -->
+    <div class="fullpage">
+        <!-- Card -->
+        <div class="card">
+            <div class="img1">
+                <img src="illustration-article.svg" alt="img">
+            </div>
+            <!-- <div class="all"> -->
+                <button class="btn">Learning</button>
+                <p>Published 21 Dec 2023</p>
+                <div class="content">
+                    <h3>HTML & CSS Foundation</h3>
+                    <p>These Languages are the backbone of the every website,Defining structure,content,and
+                        presentation.</p>
+                </div>
+                <div class="img2">
+                    <img src="img.jpg" alt="K₹!$H">
+                    <p>K₹!$H</p>
+                </div>
+            <!-- </div> -->
+        </div>
+
+    </div>
+</body>
+
+</html>
